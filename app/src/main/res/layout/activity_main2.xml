@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/bg_primary"
+    tools:context=".MainActivity2">
+
+
+
+    <TextView
+        android:id="@+id/txtWeekTitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="156dp"
+        android:layout_marginTop="36dp"
+        android:text="This week:"
+        android:textColor="@color/text_dark"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent" />
+
+    <ImageView
+        android:id="@+id/imgHappy"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/happy"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="20dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/txtWeekTitle"/>
+
+    <TextView
+        android:id="@+id/txtHappyLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="happy"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/imgHappy"
+        app:layout_constraintTop_toTopOf="@id/imgHappy"
+        app:layout_constraintBottom_toBottomOf="@id/imgHappy"/>
+
+    <TextView
+        android:id="@+id/txtHappyWeek"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Happy: 0"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/imgHappy"
+        app:layout_constraintBottom_toBottomOf="@id/imgHappy"/>
+
+
+
+    <ImageView
+        android:id="@+id/imgGood"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/good"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgHappy"/>
+
+    <TextView
+        android:id="@+id/txtGoodLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="good"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/imgGood"
+        app:layout_constraintTop_toTopOf="@id/imgGood"
+        app:layout_constraintBottom_toBottomOf="@id/imgGood"/>
+
+    <TextView
+        android:id="@+id/txtGoodWeek"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Good: 0"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/imgGood"
+        app:layout_constraintBottom_toBottomOf="@id/imgGood"/>
+
+
+
+    <ImageView
+        android:id="@+id/imgOk"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/ok"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgGood"/>
+
+    <TextView
+        android:id="@+id/txtOkLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="ok"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/imgOk"
+        app:layout_constraintTop_toTopOf="@id/imgOk"
+        app:layout_constraintBottom_toBottomOf="@id/imgOk"/>
+
+    <TextView
+        android:id="@+id/txtOkWeek"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="OK: 0"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/imgOk"
+        app:layout_constraintBottom_toBottomOf="@id/imgOk"/>
+
+
+    <ImageView
+        android:id="@+id/imgSad"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/sad"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgOk"/>
+
+    <TextView
+        android:id="@+id/txtSadLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="sad"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/imgSad"
+        app:layout_constraintTop_toTopOf="@id/imgSad"
+        app:layout_constraintBottom_toBottomOf="@id/imgSad"/>
+
+    <TextView
+        android:id="@+id/txtSadWeek"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Sad: 0"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/imgSad"
+        app:layout_constraintBottom_toBottomOf="@id/imgSad"/>
+
+
+    <ImageView
+        android:id="@+id/imgAngry"
+        android:layout_width="40dp"
+        android:layout_height="40dp"
+        android:src="@drawable/angry"
+        android:layout_marginStart="24dp"
+        android:layout_marginTop="16dp"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/imgSad"/>
+
+    <TextView
+        android:id="@+id/txtAngryLabel"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="angry"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginStart="12dp"
+        app:layout_constraintStart_toEndOf="@id/imgAngry"
+        app:layout_constraintTop_toTopOf="@id/imgAngry"
+        app:layout_constraintBottom_toBottomOf="@id/imgAngry"/>
+
+    <TextView
+        android:id="@+id/txtAngryWeek"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Angry: 0"
+        android:textSize="16sp"
+        android:textColor="@color/text_dark"
+        android:layout_marginEnd="24dp"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="@id/imgAngry"
+        app:layout_constraintBottom_toBottomOf="@id/imgAngry"/>
+
+
+    <LinearLayout
+        android:id="@+id/monthSection"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:background="@drawable/stat_rectangle"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginBottom="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="You have been happy"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/text_dark"/>
+
+        <TextView
+            android:id="@+id/txtHappyCircle"
+            android:layout_width="140dp"
+            android:layout_height="140dp"
+            android:background="@drawable/stat_circle_green"
+            android:gravity="center"
+            android:text="0"
+            android:textSize="48sp"
+            android:textColor="@color/text_dark"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:id="@+id/textView10"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="this month"
+            android:textSize="18sp"
+            android:textColor="@color/text_dark"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

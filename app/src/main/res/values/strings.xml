@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">MoodTrackerApp</string>
+    <string name="date">Enter today Date:</string>
+    <string name="pickMood">Pick your mood</string>
+    <string name="happy">happy</string>
+    <string name="good">good</string>
+    <string name="ok">ok</string>
+    <string name="sad">sad</string>
+    <string name="angry">angry</string>
+    <string name="noteOptional">Add a note(optional)</string>
+    <string name="week">This week:</string>
+    <string name="stat">You have been happy</string>
+    <string name="stat1">this month</string>
+
+</resources>
