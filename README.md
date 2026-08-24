@@ -33,4 +33,4 @@ _Add screenshots here (recommended: splash, main, history, stats)._
 - `MainActivity2` — statistics screen (week/month counts)
 - `MoodDBHelper` — SQLite database helper
 
-- ![Demo](screenshots/mood_tracker_demo.gif)
+- ![Demo](Mood-Tracker-AndroidApp/mood_tracker_demo.gif)
