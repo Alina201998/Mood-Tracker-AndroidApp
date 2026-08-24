@@ -32,3 +32,5 @@ _Add screenshots here (recommended: splash, main, history, stats)._
 - `mood_history` — history list screen (RecyclerView)
 - `MainActivity2` — statistics screen (week/month counts)
 - `MoodDBHelper` — SQLite database helper
+
+- ![Demo](screenshots/mood_tracker_demo.gif)
